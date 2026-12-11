@@ -1,6 +1,6 @@
 # 24BCA7115-WEBTECH
 
-Web Technologies lab exercises and assignments.
+Web Technologies Class exercises and assignments.
 
 ## Exercises
 
