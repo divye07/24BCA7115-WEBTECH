@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Sign Up</h2>
+        <form>
+            <h3><span class="num">1</span> Your Basic Info</h3>
+
+            <label for="name">Name:</label><br>
+            <input type="text" id="name"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email"><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password"><br><br>
+
+            <label>Age:</label><br>
+            <input type="radio" name="age" id="under18" value="under18">
+            <label for="under18">Under 18</label><br>
+            <input type="radio" name="age" id="over18" value="over18">
+            <label for="over18">Over 18</label><br><br>
+
+            <h3><span class="num">2</span> Your Profile</h3>
+
+            <label for="bio">Bio:</label><br>
+            <textarea id="bio" rows="3"></textarea><br><br>
+
+            <label for="job">Job Role:</label><br>
+            <select id="job">
+                <option value="frontend">Front-End Developer</option>
+                <option value="backend">Back-End Developer</option>
+                <option value="fullstack">Full-Stack Developer</option>
+            </select><br><br>
+
+            <label>Interests:</label><br>
+            <input type="checkbox" id="dev" value="development">
+            <label for="dev">Development</label><br>
+            <input type="checkbox" id="design" value="design">
+            <label for="design">Design</label><br>
+            <input type="checkbox" id="business" value="business">
+            <label for="business">Business</label><br><br>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+</body>
+</html>

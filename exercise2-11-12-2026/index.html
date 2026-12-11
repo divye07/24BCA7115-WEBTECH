@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Registration Form</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Responsive Registration Form</h2>
+        <form>
+            <div class="input-box">
+                <i class="fa fa-envelope"></i>
+                <input type="email" placeholder="Email">
+            </div>
+
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Password">
+            </div>
+
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Re-type Password">
+            </div>
+
+            <div class="name-row">
+                <div class="input-box">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="First Name">
+                </div>
+                <div class="input-box">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="Last Name">
+                </div>
+            </div>
+
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label><br><br>
+
+            <select>
+                <option value="">Select a country</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+            </select><br><br>
+
+            <input type="checkbox" id="terms">
+            <label for="terms">I agree with terms and conditions</label><br><br>
+
+            <input type="checkbox" id="newsletter">
+            <label for="newsletter">I want to receive the newsletter</label><br><br>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
