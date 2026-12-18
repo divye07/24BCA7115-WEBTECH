@@ -9,6 +9,7 @@ Web Technologies Class exercises and assignments.
 | [Exercise 1](./theory/exercise1-11-12-2026/) | 11-12-2026 | Complex HTML table layout built using `rowspan` and `colspan` attributes | [View Live](https://divye07.github.io/24BCA7115-WEBTECH/theory/exercise1-11-12-2026/) |
 | [Exercise 2](./theory/exercise2-11-12-2026/) | 11-12-2026 | Responsive Registration Form with email, password, gender, country dropdown, and Font Awesome v4 icons | [View Live](https://divye07.github.io/24BCA7115-WEBTECH/theory/exercise2-11-12-2026/) |
 | [Exercise 3](./theory/exercise3-11-12-2026/) | 11-12-2026 | Two-section Sign Up Form (Basic Info & Profile) with radio buttons, textarea, select menu, and checkboxes | [View Live](https://divye07.github.io/24BCA7115-WEBTECH/theory/exercise3-11-12-2026/) |
+| [Exercise 4](./theory/exercise4-15-12-2026/) | 15-12-2026 | Responsive CodingLab sidebar Menu Bar built using Bootstrap 5 and Bootstrap Icons | [View Live](https://divye07.github.io/24BCA7115-WEBTECH/theory/exercise4-15-12-2026/) |
 
 ## Lab
 
